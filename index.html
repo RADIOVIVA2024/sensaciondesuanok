@@ -46,6 +46,21 @@
 #t1-social a{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:#7dff3a;text-decoration:none;border:2px solid #7dff3a;background:#000a;box-shadow:0 0 14px #7dff3a88;transition:transform .15s}
 #t1-social a:hover{transform:scale(1.15);color:#ff6a00;border-color:#ff6a00}
 #t1-credits{margin-top:18px;font-size:.75rem;line-height:1.6;color:#cfe8d6}
+
+/* ====== CELULARES ====== */
+@media (max-width:600px){
+#t1{box-sizing:border-box;width:calc(100vw - 16px);max-width:none;margin:8px 0 8px calc(50% - 50vw + 8px)}
+#t1-body{padding:18px 14px 22px}
+#t1-body .t1-logo{width:96%;max-width:none}
+.t1-logo{width:92%;max-width:none}
+#t1-song{font-size:2.1rem}
+#t1-lab,#t1-tag{font-size:.9rem}
+#t1-play{width:104px;height:104px;font-size:2.7rem}
+#t1-vol{width:88%;height:30px}
+#t1-social{gap:14px}
+#t1-social a{width:58px;height:58px;font-size:1.8rem}
+#t1-credits{font-size:.9rem}
+}
 </style>
 
 <!-- FONDO -->
@@ -97,6 +112,8 @@
 </div>
 
 <script>
+if(!document.querySelector('meta[name="viewport"]')){var v=document.createElement('meta');v.name='viewport';v.content='width=device-width, initial-scale=1';document.head.appendChild(v);}
+
 (function(){
   var STREAM = 'https://stream.zeno.fm/ubp1kt2vdg0uv';
   var MOUNT  = 'ubp1kt2vdg0uv';
